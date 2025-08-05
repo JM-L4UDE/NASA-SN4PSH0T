@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astronomy Events on Your Birthday</title>
+    <link href="https://fonts.googleapis.com/css2?family=Avalors+Personal+Use&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="nasa.css">
+</head>
+<body>
+    
+    <video autoplay muted loop id="backgroundVideo">
+        <source src="space.mp4" type="video/mp4">
+    </video>
+
+    
+    <div class="container">
+        <h1>Astronomical Events on Your Birthdate</h1>
+        <label for="birthdate">Enter your birthdate:</label>
+        <input type="date" id="birthdate">
+        
+        
+        <button class="btn" type="button" id="submit">
+            <strong>FIND OUT!</strong>
+            <div id="container-stars">
+                <div id="stars"></div>
+            </div>
+
+            <div id="glow">
+                <div class="circle"></div>
+                <div class="circle"></div>
+            </div>
+        </button>
+        
+        <div id="eventDetails" class="event-details"></div>
+
+        <footer>
+            LAB 6 API ACTIVITY | LAUDE JM M. BSIT - 3D
+        </footer>
+    </div>
+
+    <script src="nasa.js"></script>
+</body>
+</html>
+
+
+<!-- Source sa API: https://api.nasa.gov/ -->
